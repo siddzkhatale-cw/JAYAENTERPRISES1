@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JAYA ENTERPRISES | Civil Construction in Safale, Kelve Road & Palghar</title>
+  <meta name="description" content="JAYA ENTERPRISES is a local civil construction company based at Khatale Wadi, Near Grampanchayat Varkhunti-Kamare, Waksai Road, Palghar, serving Safale, Kelve Road and surrounding areas within ~20 km." />
+  <meta name="keywords" content="Jaya Enterprises, civil construction Safale, construction company Kelve Road, Palghar civil contractor, Varkhunti Kamare Waksai Road, residential construction Safale, RCC work Palghar" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Local Business Social Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="JAYA ENTERPRISES — Civil Construction in Safale, Kelve Road & Palghar" />
+  <meta property="og:description" content="Your Home. Your Plans. Our Construction Expertise. Serving Safale, Kelve Road and surrounding areas." />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:locale:alternate" content="mr_IN" />
+  <meta property="og:locale:alternate" content="hi_IN" />
+
+  <!-- Google Fonts: Inter & Noto Sans Devanagari for Marathi and Hindi -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Verified LocalBusiness Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GeneralContractor",
+    "name": "JAYA ENTERPRISES",
+    "description": "Local civil construction company undertaking residential construction, commercial construction, RCC and structural work, renovation and redevelopment, and general civil construction work.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Khatale Wadi, Near Grampanchayat Varkhunti-Kamare, Waksai Road",
+      "addressLocality": "Palghar",
+      "addressRegion": "Maharashtra",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "GeoCircle",
+      "geoMidpoint": {
+        "@type": "GeoCoordinates",
+        "addressLocality": "Safale, Kelve Road, Palghar"
+      },
+      "geoRadius": "20000"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Top Utility & Language Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <a href="#" target="_blank" rel="noopener noreferrer" class="top-location js-maps-link" title="Open location in Google Maps">
+        <span class="icon-inline" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+        </span>
+        <span data-i18n="topLocation">Khatale Wadi, Near Grampanchayat Varkhunti-Kamare, Waksai Road, Palghar</span>
+      </a>
+      <div class="lang-selector" role="group" aria-label="Language Selector">
+        <span class="lang-label" data-i18n="langLabel">Language:</span>
+        <button type="button" class="lang-btn" data-lang="mr" onclick="setLanguage('mr')">मराठी</button>
+        <button type="button" class="lang-btn" data-lang="hi" onclick="setLanguage('hi')">हिंदी</button>
+        <button type="button" class="lang-btn active" data-lang="en" onclick="setLanguage('en')">English</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" onclick="navigateTo('home'); return false;">
+        <img
+          src="public/images/logo/logo.png"
+          alt="JAYA ENTERPRISES Logo"
+          class="brand-logo-img"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div class="brand-mark" style="display: none;">JE</div>
+        <div class="brand-text">
+          <span class="brand-name">JAYA ENTERPRISES</span>
+          <span class="brand-sub" data-i18n="brandSubtitle">Civil Construction & Development</span>
+        </div>
+      </a>
+
+      <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-page="home" data-i18n="navHome" onclick="navigateTo('home'); return false;">Home</a></li>
+          <li><a href="#services" class="nav-link" data-page="services" data-i18n="navServices" onclick="navigateTo('services'); return false;">Our Services</a></li>
+          <li><a href="#projects" class="nav-link" data-page="projects" data-i18n="navProjects" onclick="navigateTo('projects'); return false;">Our Projects</a></li>
+          <li><a href="#about" class="nav-link" data-page="about" data-i18n="navAbout" onclick="navigateTo('about'); return false;">About Us</a></li>
+          <li><a href="#contact" class="nav-link" data-page="contact" data-i18n="navContact" onclick="navigateTo('contact'); return false;">Contact Us</a></li>
+        </ul>
+        <div class="header-cta">
+          <a href="#" class="btn btn-primary btn-sm js-call-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span data-i18n="ctaCallNow">Call Now</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="mainContent">
+
+    <!-- ==========================================
+         PAGE 1: HOME
+         ========================================== -->
+    <section id="page-home" class="page-view active">
+      <!-- 1. Hero Section -->
+      <div class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="service-area-pill">
+              <span class="dot"></span>
+              <span data-i18n="servingBadge">Serving Safale, Kelve Road and surrounding areas</span>
+            </div>
+            <p class="hero-company-label">JAYA ENTERPRISES</p>
+            <h1 class="hero-title" data-i18n="heroHeadline">Your Home. Your Plans. Our Construction Expertise.</h1>
+            <p class="hero-description" data-i18n="heroDescription">
+              From complete construction to renovation and civil work, we're here to help you bring your property plans to life.
+            </p>
+            <div class="hero-actions">
+              <a href="#" class="btn btn-primary btn-lg js-call-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <span data-i18n="ctaCallNow">Call Now</span>
+              </a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg js-whatsapp-general">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                <span data-i18n="ctaWhatsApp">Enquire on WhatsApp</span>
+              </a>
+            </div>
+            <div class="hero-scope-note" data-i18n="heroScopeNote">
+              We welcome enquiries for both complete building construction projects and smaller residential or commercial civil works.
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-photo-frame">
+              <img
+                src="public/images/projects/bungalow/completed.jpeg"
+                alt="Completed Residential Bungalow by JAYA ENTERPRISES in Safale, Kelve Road and Palghar"
+                class="hero-img"
+                onerror="this.onerror=null; this.src=createSitePlaceholderSVG('Completed Residential Bungalow', 'public/images/projects/bungalow/completed.jpeg');"
+              />
+              <div class="hero-photo-caption">
+                <strong data-i18n="heroCaptionTitle">Completed Residential Bungalow & Civil Site Work</strong>
+                <span data-i18n="heroCaptionSub">Serving Safale, Kelve Road & surrounding ~20 km area in Palghar</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. About the Company Introduction -->
+      <div class="section bg-white">
+        <div class="container">
+          <div class="home-about-box">
+            <div class="section-header-left">
+              <span class="eyebrow" data-i18n="aboutEyebrow">ABOUT JAYA ENTERPRISES</span>
+              <h2 class="section-title" data-i18n="homeAboutTitle">Dependable Civil Construction for Local Homeowners & Property Owners</h2>
+            </div>
+            <div class="home-about-content">
+              <p data-i18n="homeAboutP1">
+                Based at Khatale Wadi, Near Grampanchayat Varkhunti-Kamare, Waksai Road, Palghar, JAYA ENTERPRISES undertakes residential construction, commercial construction, RCC structural work, property renovation, and general civil works across Safale, Kelve Road, and surrounding areas.
+              </p>
+              <p data-i18n="homeAboutP2">
+                Whether you are planning to build a new home on your plot, strengthen a structure with RCC work, renovate an existing house, or complete essential boundary and civil works, we focus on clear communication, practical execution, and steady stage-by-stage progress.
+              </p>
+              <button type="button" class="btn btn-outline" onclick="navigateTo('about')" data-i18n="btnReadMoreAbout">
+                Read More About Us
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Our Construction Services -->
+      <div class="section bg-light">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow" data-i18n="servicesEyebrow">WHAT WE DO</span>
+            <h2 class="section-title" data-i18n="homeServicesTitle">Our Construction Services</h2>
+            <p class="section-subtitle" data-i18n="homeServicesSub">
+              We handle both complete building projects and smaller civil construction works tailored to your property requirements.
+            </p>
+          </div>
+          <div id="homeServicesGrid" class="services-grid"></div>
+        </div>
+      </div>
+
+      <!-- 4. Featured Projects & Site Stages -->
+      <div class="section bg-white">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <span class="eyebrow" data-i18n="projectsEyebrow">ACTUAL SITE WORK</span>
+              <h2 class="section-title" data-i18n="homeProjectsTitle">Completed Work & Site Construction Stages</h2>
+              <p class="section-subtitle" data-i18n="homeProjectsSub">
+                View our completed residential bungalow stages alongside real construction stage photos from our local civil sites.
+              </p>
+            </div>
+            <button type="button" class="btn btn-outline" onclick="navigateTo('projects')" data-i18n="btnViewAllProjects">
+              View All Site Work
+            </button>
+          </div>
+          <div id="homeProjectsGrid" class="projects-grid"></div>
+        </div>
+      </div>
+
+      <!-- 5. Why Choose JAYA ENTERPRISES -->
+      <div class="section bg-light">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow" data-i18n="whyEyebrow">OUR WORK APPROACH</span>
+            <h2 class="section-title" data-i18n="whyTitle">Why Choose JAYA ENTERPRISES</h2>
+            <p class="section-subtitle" data-i18n="whySubtitle">
+              Practical, transparent, and approachable service for homeowners in Safale, Kelve Road, and nearby areas.
+            </p>
+          </div>
+          <div class="why-grid">
+            <div class="why-card">
+              <div class="why-icon">01</div>
+              <h3 data-i18n="why1Title">All Scales of Civil Work</h3>
+              <p data-i18n="why1Desc">From complete new house construction and RCC framing to home repairs, plastering, and compound walls, we handle both major and smaller civil works.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-icon">02</div>
+              <h3 data-i18n="why2Title">Direct & Clear Communication</h3>
+              <p data-i18n="why2Desc">We communicate comfortably in Marathi, Hindi, and English so homeowners always understand the work scope, material plans, and site progress.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-icon">03</div>
+              <h3 data-i18n="why3Title">Stage-by-Stage Site Supervision</h3>
+              <p data-i18n="why3Desc">Every stage—from excavation and foundation to RCC, brickwork, plastering, and finishing—is carried out systematically with owner coordination.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-icon">04</div>
+              <h3 data-i18n="why4Title">Dedicated Local Presence</h3>
+              <p data-i18n="why4Desc">Operating from Khatale Wadi, Varkhunti-Kamare, Waksai Road, Palghar, we serve Safale, Kelve Road, and nearby plots with reliable local material and site coordination.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. Local Service Area -->
+      <div class="section bg-white">
+        <div class="container">
+          <div class="service-area-card">
+            <div class="service-area-info">
+              <span class="eyebrow" data-i18n="areaEyebrow">LOCAL SERVICE AREA</span>
+              <h2 class="section-title" data-i18n="areaTitle">Serving Safale, Kelve Road and Surrounding Areas</h2>
+              <p data-i18n="areaDesc">
+                Operating from our base at Khatale Wadi, Near Grampanchayat Varkhunti-Kamare, Waksai Road, Palghar, JAYA ENTERPRISES serves homeowners, families, and property owners across Safale, Kelve Road, and surrounding areas within an approximate 20 km radius.
+              </p>
+              <ul class="area-highlights">
+                <li data-i18n="areaPoint1">Base Location: Khatale Wadi, Near Grampanchayat Varkhunti-Kamare, Waksai Road, Palghar</li>
+                <li data-i18n="areaPoint2">Service Area: Safale, Kelve Road and surrounding areas (~20 km radius)</li>
+                <li data-i18n="areaPoint3">Convenient on-site visits for plot inspection and work discussion</li>
+              </ul>
+              <div style="margin-top: 1.25rem;">
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm js-maps-link">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  <span data-i18n="btnOpenMaps">Open in Google Maps</span>
+                </a>
+              </div>
+            </div>
+            <div class="service-area-badge-box">
+              <div class="radius-circle">
+                <span class="radius-num">~20 km</span>
+                <span class="radius-label" data-i18n="radiusLabel">Local Service Radius</span>
+                <span class="radius-loc" data-i18n="servingBadge">Serving Safale, Kelve Road and surrounding areas</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7. Customer Enquiry CTA -->
+      <div class="cta-banner">
+        <div class="container cta-banner-inner">
+          <div class="cta-banner-text">
+            <h2 data-i18n="ctaBannerTitle">Planning Construction, Renovation, or Civil Work at Your Property?</h2>
+            <p data-i18n="ctaBannerDesc">Speak with us directly over a phone call or send a message on WhatsApp to discuss your requirements.</p>
+          </div>
+          <div class="cta-banner-buttons">
+            <a href="#" class="btn btn-white btn-lg js-call-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <span data-i18n="ctaCallNow">Call Now</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg js-whatsapp-general">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+              <span data-i18n="ctaWhatsApp">Enquire on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         PAGE 2: OUR SERVICES
+         ========================================== -->
+    <section id="page-services" class="page-view">
+      <div class="page-hero">
+        <div class="container">
+          <span class="eyebrow" data-i18n="servicesEyebrow">OUR SERVICES</span>
+          <h1 class="page-title" data-i18n="servicesPageTitle">Civil Construction & Development Services</h1>
+          <p class="page-subtitle" data-i18n="servicesPageSub">
+            Clear, dependable construction services for homeowners, families, and property owners in Safale, Kelve Road, and surrounding areas.
+          </p>
+        </div>
+      </div>
+
+      <div class="section bg-light">
+        <div class="container">
+          <div id="allServicesList" class="services-detailed-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         PAGE 3: OUR PROJECTS
+         ========================================== -->
+    <section id="page-projects" class="page-view">
+      <div class="page-hero">
+        <div class="container">
+          <span class="eyebrow" data-i18n="projectsEyebrow">ACTUAL SITE GALLERY</span>
+          <h1 class="page-title" data-i18n="projectsPageTitle">Completed Bungalow & Site Stage Work</h1>
+          <p class="page-subtitle" data-i18n="projectsPageSub">
+            Browse our completed bungalow construction stages alongside individual structural, masonry, and plastering stage photographs from our local work sites.
+          </p>
+        </div>
+      </div>
+
+      <div class="section bg-light">
+        <div class="container">
+          <!-- Honest Scope Banner -->
+          <div class="portfolio-note-box">
+            <strong data-i18n="portfolioNoteTitle">Authentic Site Documentation:</strong>
+            <span data-i18n="portfolioNoteText">
+              We showcase only real photographs from our actual sites—including our complete bungalow build and separate stage-wise civil work from other sites. We also undertake commercial shops, renovation, and any general civil work on request.
+            </span>
+          </div>
+
+          <!-- Category Filter Bar -->
+          <div id="projectCategoryFilters" class="filter-bar" role="tablist" aria-label="Project Categories"></div>
+
+          <!-- Project Grid -->
+          <div id="allProjectsGrid" class="projects-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         PAGE 4: ABOUT US
+         ========================================== -->
+    <section id="page-about" class="page-view">
+      <div class="page-hero">
+        <div class="container">
+          <span class="eyebrow" data-i18n="aboutEyebrow">ABOUT JAYA ENTERPRISES</span>
+          <h1 class="page-title" data-i18n="aboutPageTitle">Local Civil Construction You Can Approach With Confidence</h1>
+          <p class="page-subtitle" data-i18n="aboutPageSub">
+            Based at Khatale Wadi, Near Grampanchayat Varkhunti-Kamare, Waksai Road, Palghar — serving Safale, Kelve Road, and surrounding areas within ~20 km.
+          </p>
+        </div>
+      </div>
+
+      <div class="section bg-white">
+        <div class="container about-layout">
+          <div class="about-main">
+            <h2 data-i18n="aboutIntroHeading">Company Introduction</h2>
+            <p data-i18n="aboutIntroP1">
+              JAYA ENTERPRISES is a local civil construction and development company based at Khatale Wadi, Near Grampanchayat Varkhunti-Kamare, Waksai Road, Palghar, Maharashtra. We work closely with individual homeowners, residential property owners, and families across Safale, Kelve Road, and nearby villages who want to build a new home, renovate an existing house, or complete essential civil and structural works on their land.
+            </p>
+            <p data-i18n="aboutIntroP2">
+              We do not limit ourselves solely to large buildings. Whether you need a complete ground-up residential bungalow, commercial shop construction, RCC column-beam-slab work, house renovation, or smaller civil construction tasks, we treat every project with dedicated supervision and straightforward communication.
+            </p>
+
+            <h2 data-i18n="aboutApproachHeading">Our Work Approach & Commitment to Communication</h2>
+            <div class="approach-steps">
+              <div class="approach-item">
+                <strong data-i18n="approach1Title">1. Listening to Your Plans</strong>
+                <p data-i18n="approach1Desc">We start by understanding your plot, family needs, budget preferences, and practical requirements in Marathi, Hindi, or English.</p>
+              </div>
+              <div class="approach-item">
+                <strong data-i18n="approach2Title">2. Clear Scope of Work</strong>
+                <p data-i18n="approach2Desc">Before starting work on site, we clearly explain the construction stages—from initial site clearing and foundation to RCC, brickwork, plastering, and finishing.</p>
+              </div>
+              <div class="approach-item">
+                <strong data-i18n="approach3Title">3. Regular Site Progress & Quality Checks</strong>
+                <p data-i18n="approach3Desc">Property owners are kept informed at every stage of construction so you can review progress on site with complete peace of mind.</p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="about-sidebar">
+            <div class="info-box">
+              <h3 data-i18n="aboutQuickFacts">Company Overview</h3>
+              <ul class="fact-list">
+                <li>
+                  <span class="fact-label" data-i18n="labelCompanyName">Company Name</span>
+                  <strong>JAYA ENTERPRISES</strong>
+                </li>
+                <li>
+                  <span class="fact-label" data-i18n="labelIndustry">Industry</span>
+                  <strong data-i18n="valIndustry">Civil Construction & Development</strong>
+                </li>
+                <li>
+                  <span class="fact-label" data-i18n="labelBaseLocation">Operating Location</span>
+                  <a href="#" target="_blank" rel="noopener noreferrer" class="address-link js-maps-link">
+                    <strong data-i18n="topLocation">Khatale Wadi, Near Grampanchayat Varkhunti-Kamare, Waksai Road, Palghar</strong>
+                  </a>
+                </li>
+                <li>
+                  <span class="fact-label" data-i18n="labelServiceRadius">Service Area</span>
+                  <strong data-i18n="valServiceRadius">Safale, Kelve Road and surrounding areas (~20 km radius)</strong>
+                </li>
+                <li>
+                  <span class="fact-label" data-i18n="labelLanguages">Languages Spoken</span>
+                  <strong>मराठी, हिंदी, English</strong>
+                </li>
+              </ul>
+              <div class="sidebar-ctas">
+                <a href="#" class="btn btn-primary btn-block js-call-link" data-i18n="ctaCallNow">Call Now</a>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-block js-whatsapp-general" data-i18n="ctaWhatsApp">Enquire on WhatsApp</a>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-block js-maps-link" data-i18n="btnOpenMaps">Open in Google Maps</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         PAGE 5: CONTACT US
+         ========================================== -->
+    <section id="page-contact" class="page-view">
+      <div class="page-hero">
+        <div class="container">
+          <span class="eyebrow" data-i18n="contactEyebrow">GET IN TOUCH</span>
+          <h1 class="page-title" data-i18n="contactPageTitle">Contact JAYA ENTERPRISES</h1>
+          <p class="page-subtitle" data-i18n="contactPageSub">
+            Call us directly, message us on WhatsApp, or fill in the simple form below to discuss your construction or renovation work.
+          </p>
+        </div>
+      </div>
+
+      <div class="section bg-light">
+        <div class="container contact-grid">
+          <!-- Direct Contact Details Card -->
+          <div class="contact-info-panel">
+            <h2 data-i18n="contactDirectTitle">Direct Contact Information</h2>
+            <p class="contact-helper" data-i18n="contactDirectSub">
+              The fastest way to reach us is by phone call or WhatsApp.
+            </p>
+
+            <div class="contact-detail-items">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div>
+                  <span class="contact-label" data-i18n="labelPhone">Phone Number</span>
+                  <a href="#" class="contact-value js-call-link js-phone-display">Configure in script.js</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon whatsapp-bg">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                </div>
+                <div>
+                  <span class="contact-label" data-i18n="labelWhatsApp">WhatsApp Number</span>
+                  <a href="#" target="_blank" rel="noopener noreferrer" class="contact-value js-whatsapp-general js-whatsapp-display">Configure in script.js</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div>
+                  <span class="contact-label" data-i18n="labelBaseLocation">Operating Location</span>
+                  <a href="#" target="_blank" rel="noopener noreferrer" class="contact-value address-link js-maps-link" data-i18n="topLocation">
+                    Khatale Wadi, Near Grampanchayat Varkhunti-Kamare, Waksai Road, Palghar
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                </div>
+                <div>
+                  <span class="contact-label" data-i18n="labelServiceRadius">Approximate Service Area</span>
+                  <strong class="contact-value" data-i18n="valServiceRadius">Safale, Kelve Road and surrounding areas (~20 km radius)</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-quick-buttons">
+              <a href="#" class="btn btn-primary btn-lg js-call-link" data-i18n="ctaCallNow">Call Now</a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg js-whatsapp-general" data-i18n="ctaWhatsApp">Enquire on WhatsApp</a>
+            </div>
+
+            <!-- Interactive Google Maps Box + Direct Launch Button -->
+            <div class="maps-embed-box">
+              <iframe
+                id="googleMapEmbed"
+                class="maps-iframe"
+                title="JAYA ENTERPRISES Location — Khatale Wadi, Near Grampanchayat Varkhunti-Kamare, Waksai Road, Palghar"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=Varkhunti%20Kamare%20Waksai%20Road%20Palghar%20Maharashtra&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              ></iframe>
+              <div class="maps-footer-bar">
+                <span data-i18n="topLocation">Khatale Wadi, Near Grampanchayat Varkhunti-Kamare, Waksai Road, Palghar</span>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm js-maps-link">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  <span data-i18n="btnOpenMaps">Open in Google Maps</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Simple 4-Field Enquiry Form -->
+          <div class="contact-form-panel">
+            <h2 data-i18n="formTitle">Send a Work Enquiry</h2>
+            <p class="contact-helper" data-i18n="formSubtitle">
+              Fill in your basic details below. Submitting will prepare your enquiry for instant WhatsApp or direct communication.
+            </p>
+
+            <form id="enquiryForm" novalidate>
+              <div class="form-group">
+                <label for="customerName" data-i18n="fieldName">Your Name *</label>
+                <input type="text" id="customerName" name="customerName" required autocomplete="name" placeholder="e.g. Rajesh Patil" />
+                <span class="field-error" id="errName"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="customerPhone" data-i18n="fieldPhone">Phone Number *</label>
+                <input type="tel" id="customerPhone" name="customerPhone" required autocomplete="tel" placeholder="10-digit mobile number" />
+                <span class="field-error" id="errPhone"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="workType" data-i18n="fieldWorkType">Type of Work *</label>
+                <select id="workType" name="workType" required>
+                  <option value="Residential Construction" data-i18n="srv1Title">Residential Construction</option>
+                  <option value="Commercial Construction" data-i18n="srv2Title">Commercial Construction</option>
+                  <option value="RCC and Structural Work" data-i18n="srv3Title">RCC and Structural Work</option>
+                  <option value="Renovation and Redevelopment" data-i18n="srv4Title">Renovation and Redevelopment</option>
+                  <option value="General Civil Construction Work" data-i18n="srv5Title">General Civil Construction Work</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="projectDesc" data-i18n="fieldDesc">Short Project Description *</label>
+                <textarea id="projectDesc" name="projectDesc" rows="4" required placeholder="Briefly mention your location near Safale/Kelve Road and the work needed..."></textarea>
+                <span class="field-error" id="errDesc"></span>
+              </div>
+
+              <button type="submit" class="btn btn-whatsapp btn-lg btn-block">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                <span data-i18n="btnSubmitEnquiry">Send Enquiry on WhatsApp</span>
+              </button>
+              <div id="formFeedback" class="form-feedback" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       INDIVIDUAL PROJECT / STAGE DETAILS MODAL
+       ========================================== -->
+  <div id="projectModal" class="project-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalProjectTitle">
+    <div class="project-modal-backdrop" onclick="closeProjectModal()"></div>
+    <div class="project-modal-content">
+      <div class="project-modal-header">
+        <div>
+          <span id="modalProjectStatusBadge" class="badge-category"></span>
+          <h2 id="modalProjectTitle" class="modal-title"></h2>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeProjectModal()" aria-label="Close Project Details">&times;</button>
+      </div>
+      <div id="modalProjectBody" class="project-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="brand-logo footer-brand">
+          <img
+            src="public/images/logo/logo.png"
+            alt="JAYA ENTERPRISES Logo"
+            class="brand-logo-img footer-logo-img"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="brand-mark" style="display: none;">JE</div>
+          <div class="brand-text">
+            <span class="brand-name">JAYA ENTERPRISES</span>
+            <span class="brand-sub" data-i18n="brandSubtitle">Civil Construction & Development</span>
+          </div>
+        </div>
+        <p class="footer-desc" data-i18n="footerAbout">
+          Local civil construction company based at Khatale Wadi, Near Grampanchayat Varkhunti-Kamare, Waksai Road, Palghar — serving Safale, Kelve Road and surrounding areas within ~20 km.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading" data-i18n="footerNavHeading">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="#home" onclick="navigateTo('home'); return false;" data-i18n="navHome">Home</a></li>
+          <li><a href="#services" onclick="navigateTo('services'); return false;" data-i18n="navServices">Our Services</a></li>
+          <li><a href="#projects" onclick="navigateTo('projects'); return false;" data-i18n="navProjects">Our Projects</a></li>
+          <li><a href="#about" onclick="navigateTo('about'); return false;" data-i18n="navAbout">About Us</a></li>
+          <li><a href="#contact" onclick="navigateTo('contact'); return false;" data-i18n="navContact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading" data-i18n="footerServicesHeading">Our Services</h3>
+        <ul class="footer-links">
+          <li><a href="#services" onclick="navigateTo('services'); return false;" data-i18n="srv1Title">Residential Construction</a></li>
+          <li><a href="#services" onclick="navigateTo('services'); return false;" data-i18n="srv2Title">Commercial Construction</a></li>
+          <li><a href="#services" onclick="navigateTo('services'); return false;" data-i18n="srv3Title">RCC and Structural Work</a></li>
+          <li><a href="#services" onclick="navigateTo('services'); return false;" data-i18n="srv4Title">Renovation and Redevelopment</a></li>
+          <li><a href="#services" onclick="navigateTo('services'); return false;" data-i18n="srv5Title">General Civil Construction Work</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading" data-i18n="footerContactHeading">Contact & Location</h3>
+        <p class="footer-loc">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="footer-map-link js-maps-link" data-i18n="topLocation">
+            Khatale Wadi, Near Grampanchayat Varkhunti-Kamare, Waksai Road, Palghar
+          </a>
+        </p>
+        <p class="footer-loc" data-i18n="servingBadge">Serving Safale, Kelve Road and surrounding areas</p>
+        <div class="footer-cta-group">
+          <a href="#" class="btn btn-primary btn-sm js-call-link" data-i18n="ctaCallNow">Call Now</a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm js-whatsapp-general" data-i18n="ctaWhatsApp">Enquire on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear"></span> JAYA ENTERPRISES. <span data-i18n="footerRights">All rights reserved.</span></p>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       FIXED MOBILE BOTTOM CONTACT BAR
+       ========================================== -->
+  <div class="mobile-sticky-bar" aria-label="Quick Mobile Contact Actions">
+    <a href="#" class="mobile-bar-btn call-btn js-call-link">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+      <span data-i18n="ctaCallNow">Call Now</span>
+    </a>
+    <a href="#" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn whatsapp-btn js-whatsapp-general">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+      <span data-i18n="ctaWhatsApp">Enquire on WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- Main Application Script -->
+  <script src="script.js"></script>
+</body>
+</html> 
